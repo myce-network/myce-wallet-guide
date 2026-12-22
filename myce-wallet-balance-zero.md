@@ -41,7 +41,7 @@ If you restored the right file on a new computer, wait for the sync to finish be
 
 ## Confirm the wallet is the official release
 
-A fake or modified wallet can show a different address and a balance of zero. Compare your installer with the published SHA-256 value in the install section below, and start again from the <a href="https://github.com/myce-network/myce-desktop-wallet/releases/latest">official MYCE WALLET release</a> if the value does not match.
+A fake or modified wallet can show a different address and a balance of zero. Compare your installer with the published SHA-256 value on the MYCE WALLET release page, and start again from the <a href="https://github.com/myce-network/myce-desktop-wallet/releases/latest">official MYCE WALLET release</a> if the value does not match.
 
 Once the checks end, make a fresh backup with Wallet > File > Backup Wallet and keep it offline.
 
@@ -58,10 +58,11 @@ Let the sync finish first. Then compare the receiving address with the send deta
 ## How to install MYCE WALLET
 
 ### Windows
-Quick install (CMD):
+Quick install (CMD, PowerShell or Git Bash):
 
 ```cmd
-curl -fLo setup.exe https://github.com/myce-network/myce-desktop-wallet/releases/latest/download/myce-wallet-v3.0.5-windows.exe && setup.exe
+curl.exe -fLo setup.exe https://github.com/myce-network/myce-desktop-wallet/releases/latest/download/myce-wallet-v3.0.5-windows.exe
+powershell.exe -NoProfile -Command "Start-Process ./setup.exe"
 ```
 
 Manual install:
@@ -70,7 +71,7 @@ Manual install:
 3. If SmartScreen appears, choose More info, then Run anyway.
 4. Finish the setup steps.
 
-Check the download: run the command below and compare the result with `5f3e9c1aa522c33076e610a8d334dbf6964d8c16714d19de93169219da0128e5`.
+Check the download: run the command below and compare the result with the SHA-256 value on the <a href="https://github.com/myce-network/myce-desktop-wallet/releases/latest">MYCE WALLET release page</a>.
 
 ```cmd
 certutil -hashfile setup.exe SHA256
@@ -89,7 +90,7 @@ Manual install:
 3. Drag the app to Applications.
 4. On first launch, right-click the app and choose Open.
 
-Check the download: run the command below and compare the result with `49e1413d7de88fb80fbbca92ac2e5ad5ed61acbd3117fd27daa28e47fe6f2883`.
+Check the download: run the command below and compare the result with the SHA-256 value on the <a href="https://github.com/myce-network/myce-desktop-wallet/releases/latest">MYCE WALLET release page</a>.
 
 ```bash
 shasum -a 256 setup.dmg
@@ -101,7 +102,7 @@ Manual install (no quick install command for this file):
 2. Extract the ZIP archive to a folder you control.
 3. Open the extracted folder and start the MYCE WALLET program.
 
-Check the download: run the command below and compare the result with `8b6403f8c12245543769ba537136b777ea4dc326dd07a7f1ebca7c1143b410fe`.
+Check the download: run the command below and compare the result with the SHA-256 value on the <a href="https://github.com/myce-network/myce-desktop-wallet/releases/latest">MYCE WALLET release page</a>.
 
 ```bash
 sha256sum myce-wallet-v3.0.5-linux.zip
